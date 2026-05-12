@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Decibel · Privacy Policy</title>
+  <link rel="stylesheet" href="_assets/style.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="./">
+      <span class="mark">dB</span>
+      <h1>Decibel</h1>
+    </a>
+  </header>
+  <main>
+    <nav class="pages">
+      <a href="./">Home</a>
+      <a class="primary" href="privacy.html">Privacy</a>
+      <a href="eula.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+
+    <div class="card">
+      <h2 style="margin-top:0">Privacy Policy</h2>
+      <p class="small">Last updated: 12 May 2026 · effective immediately.</p>
+
+      <p>Decibel ("the app", "we") is published by Atrium ("the publisher"). This policy explains what we collect, what we do not, and the lawful bases on which we act under GDPR, the California Consumer Privacy Act (CCPA / CPRA), and Apple's App Store Privacy Nutrition Label requirements.</p>
+
+      <p>Decibel is built around a single privacy promise: <strong>no microphone audio ever leaves your device, and no personal data is collected.</strong></p>
+
+      <h3>1. What Decibel does with your microphone</h3>
+      <p>Decibel measures the sound-pressure level around you using your iPhone or Apple Watch microphone. The audio buffer is analysed in real time by Apple's Accelerate / vDSP framework and <strong>discarded</strong> as soon as the analysis is complete (usually within 85 ms).</p>
+      <ul>
+        <li>Decibel does <strong>not</strong> use <code>AVAudioRecorder</code>.</li>
+        <li>Decibel does <strong>not</strong> persist raw audio to disk.</li>
+        <li>Decibel does <strong>not</strong> transmit audio to any server.</li>
+      </ul>
+
+      <h3>2. What Decibel stores locally</h3>
+      <p>Decibel uses Apple's on-device SwiftData store to keep:</p>
+      <ul>
+        <li>The dB-SPL summary of each measurement session you choose to save (LAeq, LAmax, LCpeak, L10/L50/L90, OSHA dose %).</li>
+        <li>Per-second LAeq samples from a saved session (used to redraw the in-app chart and the PDF report).</li>
+        <li>Saved environment baselines you create ("my living room", "my office").</li>
+        <li>Your subscription state (via Apple StoreKit; we never see your Apple ID).</li>
+        <li>Your calibration trim and preferences (via <code>UserDefaults</code>).</li>
+      </ul>
+      <p>This data lives <strong>only on your device</strong>. It is not synced anywhere by Decibel. If you delete the app or wipe your device, it is gone.</p>
+
+      <h3>3. Data Decibel does NOT collect</h3>
+      <ul>
+        <li>We do <strong>not</strong> collect or transmit microphone audio.</li>
+        <li>We do <strong>not</strong> collect your location.</li>
+        <li>We do <strong>not</strong> collect contacts, photos, or HealthKit data unless you explicitly grant permission for Decibel to <strong>write</strong> environmental noise levels to Apple Health, in which case the data goes to Apple Health and stays under your control.</li>
+        <li>We do <strong>not</strong> use any analytics SDKs (no Firebase, no Mixpanel, no Amplitude, no Crashlytics).</li>
+        <li>We do <strong>not</strong> use any advertising or tracking SDKs.</li>
+        <li>We do <strong>not</strong> request the IDFA (advertising identifier).</li>
+      </ul>
+
+      <h3>4. Network usage</h3>
+      <p>Decibel makes <strong>zero network requests during measurement</strong>. The only network connections the app makes are:</p>
+      <ul>
+        <li>StoreKit / App Store, for purchases, restores, and subscription receipt validation (handled by iOS).</li>
+        <li>Optional outbound links you tap (Privacy Policy, EULA, Support) — these open in Safari and are not initiated by Decibel.</li>
+      </ul>
+
+      <h3>5. Apple HealthKit</h3>
+      <p>If you grant permission, Decibel can write your environmental noise level to Apple Health using the standard <code>HKQuantityTypeIdentifierEnvironmentalAudioExposure</code> data type. Health data flows through Apple's HealthKit API on your device only; it never reaches the publisher. You may revoke this permission in Settings → Privacy &amp; Security → Health at any time.</p>
+
+      <h3>6. Subscription billing</h3>
+      <p>Subscriptions are billed by Apple under your Apple ID. You can manage or cancel at any time at <strong>Settings → Apple ID → Subscriptions</strong> on your device. Decibel does not see your payment details. <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple's App Store privacy practices</a> apply.</p>
+
+      <h3>7. Children</h3>
+      <p>Decibel is rated 4+ and does not collect any personal information from any user, including children.</p>
+
+      <h3>8. Your rights</h3>
+      <p>Because we hold no personal data on our servers, GDPR/CCPA subject-access, deletion, portability and "do not sell" requests can be fulfilled by simply deleting the app from your device. Should this ever change, you may contact us at the address below and we will respond within 30 days.</p>
+
+      <h3>9. Changes to this policy</h3>
+      <p>If we ever change our data practices, we will revise this page and bump the "Last updated" date. Material changes will be surfaced inside the app before they take effect.</p>
+
+      <h3>10. Contact</h3>
+      <p>Email <a href="mailto:support@decibel.app">support@decibel.app</a>.</p>
+    </div>
+  </main>
+  <footer>
+    <a href="./">Home</a> · <a href="privacy.html">Privacy</a> · <a href="eula.html">Terms</a> · <a href="support.html">Support</a>
+    <div style="margin-top:6px">© 2026 Atrium</div>
+  </footer>
+</body>
+</html>
